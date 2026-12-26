@@ -37,13 +37,13 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 
 If you have Python 3, you can download this whole repository and use the included script instead:
 
-    python3 apply_bps.py "Onegai My Melody (Japan).nds" patch/onegai-my-melody-english-v1.0.bps "Onegai My Melody (English).nds"
+    python3 apply_bps.py "Onegai My Melody (Japan).nds" patch/onegai-my-melody-english-v1.1.bps "Onegai My Melody (English).nds"
 
-The patched ROM should be 16,777,216 bytes with CRC32 `5CC959AA`.
+The patched ROM should be 16,777,216 bytes with CRC32 `A7D1E1D3`.
 
 ## Testing
 
-An earlier build was played from start to credits on a real DS Lite with an R4 flashcart. That playthrough found a freeze when choosing Continue after the ending, which is fixed in this release. The fix was tested in DeSmuME and tried on real hardware with a DS Pico flashcart. The lettering on buttons and headings was changed after that, and checked in DeSmuME.
+An earlier build was played from start to credits on a real DS Lite with an R4 flashcart. That playthrough found a freeze when choosing Continue after the ending, which is fixed in this release. The fix was tested in DeSmuME and tried on real hardware with a DS Pico flashcart. The lettering on buttons, headings and the title subtitle was changed after that, and checked in DeSmuME.
 
 ## Known issues
 
@@ -55,6 +55,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.1:** Cleaner title subtitle: the letters are spaced apart so they no longer run together, and the outline is smoother.
 - **v1.0:** First public release.
 
 ## Credits
