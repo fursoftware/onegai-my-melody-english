@@ -30,7 +30,7 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 | CRC32 | `99EE8DC8` |
 | SHA-1 | `013761eefa4057a17cd5d303dd3106fb5ddaef52` |
 
-1. Download the `.bps` file from the [`patch`](patch) folder.
+1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
 4. Play the new ROM in a DS emulator or on a real DS with a flashcart.
